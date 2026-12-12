@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://bnw0q2dkwa52n"]
+
+[ext_resource type="Script" uid="uid://bh3ryvuflbt74" path="res://scripts/win_screen.gd" id="1_erk2x"]
+[ext_resource type="Texture2D" uid="uid://bg2lpohkcq7al" path="res://sprite/WScreen.png" id="1_wv5lq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_erk2x"]
+atlas = ExtResource("1_wv5lq")
+region = Rect2(0, 0, 580, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2l6cc"]
+atlas = ExtResource("1_wv5lq")
+region = Rect2(580, 0, 580, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e41g7"]
+atlas = ExtResource("1_wv5lq")
+region = Rect2(1160, 0, 580, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0lrm4"]
+atlas = ExtResource("1_wv5lq")
+region = Rect2(0, 320, 580, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6s1kg"]
+atlas = ExtResource("1_wv5lq")
+region = Rect2(580, 320, 580, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bqn3h"]
+atlas = ExtResource("1_wv5lq")
+region = Rect2(1160, 320, 580, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnnn4"]
+atlas = ExtResource("1_wv5lq")
+region = Rect2(0, 640, 580, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_doie2"]
+atlas = ExtResource("1_wv5lq")
+region = Rect2(580, 640, 580, 320)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xlxw5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_erk2x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2l6cc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e41g7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0lrm4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6s1kg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bqn3h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0lrm4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6s1kg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bqn3h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0lrm4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6s1kg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bqn3h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnnn4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnnn4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_doie2")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="WinScreen" type="Node2D" unique_id=610700767]
+script = ExtResource("1_erk2x")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=258127594]
+zoom = Vector2(2, 2)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=581813679]
+sprite_frames = SubResource("SpriteFrames_xlxw5")
+autoplay = "default"
+frame = 14
+frame_progress = 1.0
+
+[node name="Button" type="Button" parent="." unique_id=2044050774]
+visible = false
+offset_left = -236.0
+offset_right = -183.0
+offset_bottom = 31.0
+text = "Menu"
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

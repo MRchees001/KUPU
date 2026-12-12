@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bfkaj6oni7w8l"]
+
+[ext_resource type="Texture2D" uid="uid://dkjxc6pjg3ai" path="res://icon.svg" id="1_6e84v"]
+
+[node name="Node2D" type="Node2D" unique_id=2091210450]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=186939833]
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=943473194]
+position = Vector2(-298.99997, -25.50003)
+scale = Vector2(4.1093755, 4.8984375)
+texture = ExtResource("1_6e84v")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=776626022]
+position = Vector2(305, -34.50003)
+scale = Vector2(4.1093755, 4.8984375)
+texture = ExtResource("1_6e84v")
+
+[node name="Back" type="Button" parent="." unique_id=1756626952]
+offset_left = -623.0
+offset_top = 203.5
+offset_right = -430.0
+offset_bottom = 321.5
+theme_override_font_sizes/font_size = 80
+text = "Back"
+metadata/_edit_use_anchors_ = true

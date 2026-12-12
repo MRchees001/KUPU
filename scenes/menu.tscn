@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://c4biuabgh1icr"]
+
+[ext_resource type="Script" uid="uid://bvd37scdlsgsu" path="res://scripts/menu.gd" id="1_yqeox"]
+[ext_resource type="Texture2D" uid="uid://dxys61bs6pdyf" path="res://sprite/Title.png" id="2_con2f"]
+[ext_resource type="Texture2D" uid="uid://cv7y6j4qu2xia" path="res://sprite/Menu.png" id="3_con2f"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xlxw5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_con2f")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Control" type="Control" unique_id=304915324]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.17, 0.17)
+script = ExtResource("1_yqeox")
+
+[node name="HBoxContainer" type="VBoxContainer" parent="." unique_id=700394932]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -1.057
+anchor_top = 0.46600002
+anchor_right = -0.372
+anchor_bottom = 1.0530001
+offset_left = 0.018920898
+offset_top = -0.22589111
+offset_right = -0.31069946
+offset_bottom = 0.19281006
+grow_vertical = 2
+theme_override_constants/separation = 100
+alignment = 2
+
+[node name="Button" type="Button" parent="HBoxContainer" unique_id=1964931570]
+layout_mode = 2
+theme_override_font_sizes/font_size = 80
+text = "Play"
+
+[node name="Button2" type="Button" parent="HBoxContainer" unique_id=1266485252]
+layout_mode = 2
+theme_override_font_sizes/font_size = 80
+text = "Play (True Gamer)"
+
+[node name="Button3" type="Button" parent="HBoxContainer" unique_id=1112870159]
+layout_mode = 2
+theme_override_font_sizes/font_size = 80
+text = "Leave"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=856941588]
+position = Vector2(-729.41174, -499.99997)
+rotation = -0.04363323
+scale = Vector2(8, 8)
+texture = ExtResource("2_con2f")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1500187387]
+z_index = -374
+position = Vector2(-7.6293945e-06, 0)
+scale = Vector2(5.883804, 5.96892)
+sprite_frames = SubResource("SpriteFrames_xlxw5")
+
+[connection signal="pressed" from="HBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="HBoxContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="HBoxContainer/Button3" to="." method="_on_button_2_pressed"]

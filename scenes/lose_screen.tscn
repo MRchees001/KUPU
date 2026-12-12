@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://da70dtososrpe"]
+
+[ext_resource type="Script" uid="uid://dh2mdbfq7fkl" path="res://scripts/lose_screen.gd" id="1_1n1m7"]
+[ext_resource type="Texture2D" uid="uid://baixgxkgf27fu" path="res://sprite/images.jpg" id="1_uglf1"]
+
+[node name="LoseScreen" type="Node2D" unique_id=501641170]
+script = ExtResource("1_1n1m7")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=519649954]
+
+[node name="Images" type="Sprite2D" parent="." unique_id=722214628]
+position = Vector2(-3.8146973e-06, 1.9073486e-06)
+scale = Vector2(1.347674, 0.6285971)
+texture = ExtResource("1_uglf1")
+
+[node name="Button" type="Button" parent="." unique_id=754659643]
+offset_left = -236.0
+offset_right = -183.0
+offset_bottom = 31.0
+text = "Menu"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
